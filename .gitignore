@@ -54,9 +54,50 @@ dkms.conf
 # debug information files
 *.dwo
 
-# ESP-IDF build output and local tool caches
+# Coverage
+*.gcno
+*.gcda
+*.gcov
+
+# ESP-IDF
 build/
 managed_components/
 sdkconfig
 sdkconfig.old
+sdkconfig.ci
+flasher_args.json
+flash_app_args
+flash_args
+*.bin
+
+# CMake, when a build is run outside build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CMakeUserPresets.json
+compile_commands.json
+.ninja_deps
+.ninja_log
+
+# clangd and ccache
 .cache/
+.ccache/
+
+# Python (idf.py)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Editors
+.idea/
+*.swp
+*~
+
+# GDB
+.gdb_history
+
+# OS
+.DS_Store
+Thumbs.db
