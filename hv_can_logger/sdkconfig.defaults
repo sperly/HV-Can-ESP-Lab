@@ -1,0 +1,11 @@
+CONFIG_IDF_TARGET="esp32c6"
+
+# Frames are printed on the USB Serial/JTAG port (same USB-C connector).
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+
+# The four pages create a few hundred widgets. The default 64 KB pool runs out.
+CONFIG_LV_MEM_SIZE=131072
+
+# LVGL fonts used by the UI.
+CONFIG_LV_FONT_MONTSERRAT_12=y
+CONFIG_LV_FONT_MONTSERRAT_14=y

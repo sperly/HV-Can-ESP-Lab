@@ -1,0 +1,21 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "can_bus.c"
+        "can_filter.c"
+        "clock.c"
+        "settings.c"
+        "board_display.c"
+        "board_touch.c"
+        "ui.c"
+    INCLUDE_DIRS
+        "."
+    PRIV_REQUIRES
+        esp_driver_twai
+        esp_driver_i2c
+        esp_driver_spi
+        esp_driver_gpio
+        esp_lcd
+        nvs_flash
+        esp_timer
+)
